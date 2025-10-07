@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gram-Schmidt Orthogonalization</title>
+    <link rel="stylesheet" href="Gram-Schmidt.css">
+    <link rel="shortcut icon" href="/Images/calculating.png" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <h1>Gram-Schmidt Orthogonalization</h1>
+        <form onsubmit="event.preventDefault(); generateInputs();">
+            <label for="numVectors">Number of Vectors:</label>
+            <input type="number" id="numVectors" value="2" min="2" required>
+            <br>
+            <label for="dimension">Dimension:</label>
+            <input type="number" id="dimension" value="2" min="1" required>
+            <br>
+            <button type="submit">Set Vectors</button>
+        </form>
+        <div id="vectorInputs" class="vector-inputs"></div>
+        <button onclick="calculateOrthogonalVectors()">Calculate</button>
+        <button onclick="resetForm()">Reset</button>
+        <h2>Orthogonal Vectors:</h2>
+        <div id="result" class="result"></div>
+    </div>
+
+    <script src="Gram-Schmidt.js"></script>
+</body>
+</html>
